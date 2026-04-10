@@ -1,0 +1,32 @@
+@ApiPrueba_HostAddress = https://localhost:7000
+
+### 1. Obtener todos los nombres
+GET {{ApiPrueba_HostAddress}}/api/saludo
+
+###
+
+### 2. Obtener saludo de uno específico
+GET {{ApiPrueba_HostAddress}}/api/saludo/Ana
+
+###
+
+### 3. Agregar un nombre nuevo
+POST {{ApiPrueba_HostAddress}}/api/saludo
+Content-Type: application/json
+
+"Maria"
+
+###
+
+### 4. Actualizar un nombre
+PUT {{ApiPrueba_HostAddress}}/api/saludo/Ana
+Content-Type: application/json
+
+"Anita"
+
+###
+
+### 5. Eliminar un nombre
+DELETE {{ApiPrueba_HostAddress}}/api/saludo/Ana
+
+###

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YUnRGyQLUWQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\CompuFire\\Desktop\\Clases\\api\\ApiPrueba\\ApiPrueba.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CompuFire\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\CompuFire\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
